@@ -1,4 +1,3 @@
-Welcome to the UIcore wiki!
 # UIcore Wiki
 
 > **Language:** English | [Русская версия](Home-RU)
@@ -10,9 +9,11 @@ UIcore is a world-space interface framework for Minecraft servers. It places men
 - [Install UIcore](Installation) and its required dependency.
 - [Create a menu](Menu-Guide) using YAML.
 - [Extend UIcore with Java](Java-API).
-- [Configure integrations](Integrations).
-- [Check compatibility and known client issues](Compatibility).
-- [Explore the demo menus](Showcase).
+- [Configure built-in and optional integrations](Integrations).
+- [Check tested server builds and known client issues](Compatibility).
+- [Try the bundled menus and watch the demos](Showcase).
+
+The repository's English documentation files are linked throughout these pages for complete configuration details and API reference.
 
 ## Features
 
@@ -20,7 +21,7 @@ UIcore is a world-space interface framework for Minecraft servers. It places men
 - Chat input fields, toggles, permissions, click requirements, cooldowns, and per-player element states.
 - Reusable templates, item slots, player avatars, and personal Sponge schematic previews.
 - Per-menu controls for menu visibility, player visibility, and damage caused by other players.
-- Optional Vault and LuckPerms support, plus PlaceholderAPI, FancyNpcs, SkinsRestorer, and CraftEngine integrations.
+- Built-in optional Vault and LuckPerms integrations, plus optional PlaceholderAPI, FancyNpcs, SkinsRestorer, and CraftEngine support.
 - Public Java API for actions, data providers, conditions, and custom components.
 
 ## Requirements
@@ -28,7 +29,7 @@ UIcore is a world-space interface framework for Minecraft servers. It places men
 - Minecraft 1.21.1 or newer on Paper or a compatible server.
 - PacketEvents 2.14.0 is required.
 - Use the Java runtime required by your Minecraft/server build. UIcore uses Java 17 bytecode.
-- On Folia, keep each menu scene within the camera region.
+- On Folia, keep every menu scene within the camera's region.
 
 ## Project
 
