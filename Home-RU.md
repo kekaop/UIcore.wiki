@@ -8,6 +8,7 @@ UIcore — фреймворк для интерфейсов на Minecraft-се�
 
 - [Установить UIcore](Installation-RU) и обязательную зависимость.
 - [Создать меню](Menu-Guide-RU) в YAML.
+- [Настроить катсцены](https://github.com/kekaop/UIcore/blob/orven/normal-source-build/docs/CUTSCENES_RU.md) или [добавить перетаскивание и зум](https://github.com/kekaop/UIcore/blob/orven/normal-source-build/docs/INTERACTIONS_1_1_RU.md).
 - [Расширить UIcore на Java](Java-API-RU).
 - [Настроить встроенные и дополнительные интеграции](Integrations-RU).
 - [Посмотреть проверенные сборки и известные проблемы клиента](Compatibility-RU).
@@ -34,6 +35,6 @@ UIcore — фреймворк для интерфейсов на Minecraft-се�
 ## Проект
 
 - [Исходный код](https://github.com/kekaop/UIcore)
-- [Релиз 1.0.0](https://github.com/kekaop/UIcore/releases/tag/v1.0.0)
+- [Релиз 1.1.0](https://github.com/kekaop/UIcore/releases/tag/v1.1.0)
 - [Лицензия AGPL-3.0](https://github.com/kekaop/UIcore/blob/orven/normal-source-build/LICENSE)
 - Оригинальный плагин: [CustomScreenMenu автора wuhaoxian123](https://builtbybit.com/resources/customscreenmenu.108929/), публикация основана на разрешении автора.

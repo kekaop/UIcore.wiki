@@ -8,7 +8,7 @@ UIcore targets Minecraft 1.21.1 and newer and declares Paper and Folia support. 
 
 The release validation recorded local startup, reload, and shutdown checks on available Paper, Folia, Purpur, and Leaf builds. A test player also opened and closed `demo_main` on Folia 1.21.11. These results do not mean every interaction or optional integration was tested on every build.
 
-See the [compatibility matrix](https://github.com/kekaop/UIcore/blob/orven/normal-source-build/docs/COMPATIBILITY.md) for exact versions and limits. On Folia, keep each menu scene inside the camera's region.
+UIcore 1.1.0 passed interaction and cutscene protocol tests on Paper and Folia 26.1.2. On Folia, keep each menu scene inside the camera's region. [Compatibility matrix](https://github.com/kekaop/UIcore/blob/orven/normal-source-build/docs/COMPATIBILITY.md) · [Release verification](https://github.com/kekaop/UIcore/blob/orven/normal-source-build/release/VALIDATION.md)
 
 ## NoChatReports and chat input
 
@@ -16,4 +16,4 @@ NoChatReports may interfere with signed chat and menu text input on some client 
 
 ## Before deploying
 
-Test the exact UIcore and server builds together. Check menu interactions, chat input, visibility with multiple players, schematics, reload, and shutdown. Verify optional plugin integrations against their installed versions. Use the [smoke checklist](https://github.com/kekaop/UIcore/blob/orven/normal-source-build/docs/SMOKE_CHECKLIST.md).
+Test the exact UIcore and server builds together. Check menu interactions, chat input, visibility with multiple players, schematics, reload, and shutdown. Verify optional integrations against the plugin versions installed on your server.

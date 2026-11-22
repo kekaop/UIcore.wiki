@@ -22,6 +22,8 @@ welcome:
 
 Save as `welcome.yml`, run `/uicore reload`, then open it with `/uicore run welcome`.
 
+Add [parent groups, drag and drop, or zoom](https://github.com/kekaop/UIcore/blob/orven/normal-source-build/docs/INTERACTIONS_1_1.md), or attach a [camera cutscene](https://github.com/kekaop/UIcore/blob/orven/normal-source-build/docs/CUTSCENES.md).
+
 ## Elements and interactions
 
 Use text for labels and buttons, items for item displays, and the documented input, avatar, slot, and schematic features for their specific use cases. Element properties control position, appearance, hitbox, hover behavior, permissions, click requirements, cooldowns, and actions. Menus can navigate to another menu and can collect typed input through chat.

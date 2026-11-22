@@ -8,14 +8,14 @@ UIcore exposes a Java API for plugins that want to add menu actions, provide dat
 
 ```xml
 <dependency>
-  <groupId>org.orvencraft.uicore</groupId>
+  <groupId>io.github.kekaop</groupId>
   <artifactId>uicore-api</artifactId>
   <version>1.0.0</version>
   <scope>provided</scope>
 </dependency>
 ```
 
-Declare UIcore as a `softdepend` if your extension can run without it, or as a required dependency if it cannot. Compile against the published API artifact and use the API interfaces rather than implementation classes.
+Maven Central hosts API 1.0.0. For the new API, run `mvn -pl uicore-api -am install` from the 1.1.0 source checkout and use version `1.1.0` in the dependency. See the [API reference](https://github.com/kekaop/UIcore/blob/orven/normal-source-build/docs/API_USAGE.md) for cutscene control and drag events.
 
 ## Extension capabilities
 

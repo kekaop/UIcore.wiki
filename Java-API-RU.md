@@ -8,14 +8,14 @@ UIcore предоставляет Java API для плагинов, которы
 
 ```xml
 <dependency>
-  <groupId>org.orvencraft.uicore</groupId>
+  <groupId>io.github.kekaop</groupId>
   <artifactId>uicore-api</artifactId>
   <version>1.0.0</version>
   <scope>provided</scope>
 </dependency>
 ```
 
-Укажи UIcore как `softdepend`, если расширение может работать без него, или как обязательную зависимость. Собирай расширение против API-артефакта и используй интерфейсы API вместо классов реализации.
+В Maven Central доступен API 1.0.0. Для нового API выполни `mvn -pl uicore-api -am install` из исходников 1.1.0 и укажи версию `1.1.0` в зависимости. Управление катсценами и события перетаскивания описаны в [справочнике API](https://github.com/kekaop/UIcore/blob/orven/normal-source-build/docs/API_USAGE.md).
 
 ## Возможности API
 

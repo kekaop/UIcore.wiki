@@ -8,6 +8,7 @@ UIcore is a world-space interface framework for Minecraft servers. It places men
 
 - [Install UIcore](Installation) and its required dependency.
 - [Create a menu](Menu-Guide) using YAML.
+- [Build camera cutscenes](https://github.com/kekaop/UIcore/blob/orven/normal-source-build/docs/CUTSCENES.md) or [add drag and drop and zoom](https://github.com/kekaop/UIcore/blob/orven/normal-source-build/docs/INTERACTIONS_1_1.md).
 - [Extend UIcore with Java](Java-API).
 - [Configure built-in and optional integrations](Integrations).
 - [Check tested server builds and known client issues](Compatibility).
@@ -34,6 +35,6 @@ The repository's English documentation files are linked throughout these pages f
 ## Project
 
 - [Source repository](https://github.com/kekaop/UIcore)
-- [Release 1.0.0](https://github.com/kekaop/UIcore/releases/tag/v1.0.0)
+- [Release 1.1.0](https://github.com/kekaop/UIcore/releases/tag/v1.1.0)
 - [License: AGPL-3.0](https://github.com/kekaop/UIcore/blob/orven/normal-source-build/LICENSE)
 - Original project: [CustomScreenMenu by wuhaoxian123](https://builtbybit.com/resources/customscreenmenu.108929/), included with the author's permission.
