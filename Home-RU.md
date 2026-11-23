@@ -8,13 +8,14 @@ UIcore — фреймворк для интерфейсов на Minecraft-се�
 
 - [Установить UIcore](Installation-RU) и обязательную зависимость.
 - [Создать меню](Menu-Guide-RU) в YAML.
-- [Настроить катсцены](https://github.com/kekaop/UIcore/blob/orven/normal-source-build/docs/CUTSCENES_RU.md) или [добавить перетаскивание и зум](https://github.com/kekaop/UIcore/blob/orven/normal-source-build/docs/INTERACTIONS_1_1_RU.md).
+- [Настроить катсцены](https://github.com/kekaop/UIcore/wiki/Cutscenes-RU) или [добавить перетаскивание и зум](https://github.com/kekaop/UIcore/wiki/Interactions-RU).
+- [Настроить слоты и шаблоны](https://github.com/kekaop/UIcore/wiki/Slots-and-Templates-RU) или [оживить координаты выражениями](https://github.com/kekaop/UIcore/wiki/Dynamic-Coordinates-RU).
 - [Расширить UIcore на Java](Java-API-RU).
 - [Настроить встроенные и дополнительные интеграции](Integrations-RU).
 - [Посмотреть проверенные сборки и известные проблемы клиента](Compatibility-RU).
 - [Попробовать демонстрационные меню и посмотреть видео](Showcase-RU).
 
-В этих статьях есть ссылки на английские документы репозитория с полным описанием настроек и API.
+В боковом меню собраны установка, примеры YAML и справочник Java API. После установки начни с `/uicore run demo_main`.
 
 ## Возможности
 

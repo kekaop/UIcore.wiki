@@ -1,34 +1,29 @@
-# Installation
+# Install UIcore 1.1.0
 
-> **Language:** English | [Русская версия](Installation-RU)
+> English | [Русский](https://github.com/kekaop/UIcore/wiki/Installation-RU)
 
-## Requirements
+UIcore creates menus from world-space elements: text, items, buttons, element states, and player-specific schematic previews. Menus are configured in YAML and controlled by plugin commands.
 
-- Minecraft 1.21.1 or newer on Paper or a compatible server.
-- [PacketEvents 2.14.0 Spigot](https://modrinth.com/plugin/packetevents/version/m78nFxYg) is required.
-- Use the Java runtime required by your selected Minecraft/server build. UIcore's plugin and API use Java 17 bytecode.
-- PlaceholderAPI, FancyNpcs, SkinsRestorer, CraftEngine, Vault, and LuckPerms are optional.
+## Install the plugin
 
-## Install
+1. Stop the server and back up the world and `plugins/UIcore/` if this is an update.
+2. Download [UIcore 1.1.0](https://github.com/kekaop/UIcore/releases/tag/v1.1.0) and [PacketEvents 2.14.0 Spigot](https://modrinth.com/plugin/packetevents/version/m78nFxYg). Put both JARs in `plugins/`.
+3. Start the server. UIcore creates its configuration and example menus in `plugins/UIcore/menu/`.
+4. Stand in an open area and run `/uicore run demo_main`. Close the menu with `/uicore stop`.
+5. Try `demo_cutscene`, `demo_drag`, and `demo_zoom` with `/uicore run <menu>`.
 
-1. Stop the server.
-2. Download `UIcore-1.1.0.jar` from the [GitHub release](https://github.com/kekaop/UIcore/releases/tag/v1.1.0).
-3. Place UIcore and PacketEvents in the server's `plugins/` directory.
-4. Start the server. UIcore creates its configuration and example menus in `plugins/UIcore/menu/`.
-5. Stand in an open area and run `/uicore run demo_main`. Close with `/uicore stop`.
+UIcore supports Minecraft 1.21.1 and newer. It uses Java 17 bytecode; run the server with the Java runtime required by its build. See the [compatibility matrix](https://github.com/kekaop/UIcore/wiki/Compatibility) for tested server combinations. PacketEvents is required; PlaceholderAPI, FancyNpcs, SkinsRestorer, CraftEngine, Vault, and LuckPerms are optional.
 
-## Create a menu
+## Create your menu
 
-Create a `.yml` file in `plugins/UIcore/menu/`. Start with `camera-position.type: player`, then run `/uicore reload` after editing. Open a bundled example from the [demo list](Showcase).
+Create a `.yml` file in `plugins/UIcore/menu/`. The `demo_*` files show the syntax and do not modify existing menus. Begin with `camera-position.type: player`, then run `/uicore reload` after an edit and check the log for YAML errors. See the [menu authoring guide](https://github.com/kekaop/UIcore/wiki/Menu-Guide) for the complete syntax.
 
-Read the complete [English installation guide](https://github.com/kekaop/UIcore/blob/orven/normal-source-build/release/INSTALL.md) and [menu authoring guide](https://github.com/kekaop/UIcore/blob/orven/normal-source-build/docs/MENU_AUTHORING_GUIDE.md). The latter covers coordinates, element types, input, states, templates, slots, permissions, and schematic previews.
+Console actions are disabled by default. If you need them, allow only commands you trust through `security.allow-console-commands` and `security.console-command-allowlist` in `config.yml`.
 
-Console commands triggered by a menu are disabled by default. If required, enable them and set an explicit command allowlist in `config.yml`.
+For schematic previews, put Sponge `.schem` v2 or v3 files in `plugins/UIcore/schematics/`, list the file under the menu's `schematics:` section, and run `/uicore reload`. The preview is visible only to the player and does not modify world blocks. Container contents and other block entities, entities, and biomes are not shown.
 
-## Folia
+On Folia, keep all elements in one scene inside the camera region. If a large menu crosses a region boundary, choose a different camera position or reduce the distance to its elements.
 
-Keep all elements in one menu scene within the camera region. If a scene crosses a region boundary, move the camera or reduce the distance to the elements.
+## Update an existing server
 
-## Upgrade
-
-Stop the server before replacing the JAR. Back up YAML files and schematics. Replace only UIcore; don't overwrite your configs with archive examples. After startup, test menus, clicks, navigation, `/uicore stop`, and the server log.
+Stop the server before replacing the JAR. Keep your YAML files and schematics, then replace only UIcore in `plugins/`. After startup, run the main menus, clicks, scene changes, and `/uicore stop`, then check the log. Do not overwrite your configuration with archive examples: UIcore adds an example only when a file with that name does not exist.

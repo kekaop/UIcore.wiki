@@ -1,26 +1,66 @@
-# Integrations
+# Built-in Vault and LuckPerms support
 
-> **Language:** English | [Русская версия](Integrations-RU)
+> English | [Русский](https://github.com/kekaop/UIcore/wiki/Integrations-RU)
 
-UIcore starts without optional integrations. Install the plugin for the feature you need; the core menu system does not depend on these plugins.
+Vault and LuckPerms work directly with UIcore. You don't need a separate adapter. Both plugins are optional: UIcore starts without them, while their data and conditions remain unavailable. Install the plugin you need and restart the server.
 
-## Built in
+## Other optional integrations
 
-### Vault
+- **PlaceholderAPI** resolves placeholders in supported menu values.
+- **FancyNpcs** provides per-player NPC mirrors. **SkinsRestorer** can supply skins for the mirror.
+- **CraftEngine** adds support for its custom item, image, and shift tags.
 
-When Vault and an economy provider are present, menus can read `{vault:balance}`, `{vault:formatted-balance}`, and the `vault:has-balance` condition. These handlers read balances only; they do not withdraw or deposit money.
+## Show a Vault balance
 
-### LuckPerms
+`vault:balance` requires Vault and a registered economy service. It returns a number, so you can also use it in numeric element properties. `vault:formatted-balance` returns a string formatted by the economy provider.
 
-When LuckPerms is present, menus can read the online player's primary group, prefix, and suffix, check inherited group membership, and compare metadata in the current context. UIcore caches values briefly and supports refreshing the open menu through the API.
+```yaml
+shop:
+  camera-position:
+    type: player
+    distance: 1.5
+  layout:
+    balance:
+      name: '<gold>Balance: {vault:formatted-balance}'
+      x: 0
+      y: 0.5
+      z: 3.5
+    offer:
+      name: '<green>Available with a balance of 100 or more'
+      x: 0
+      y: 0
+      z: 3.5
+      visible-if:
+        custom:
+          type: vault:has-balance
+          amount: 100
+```
 
-## Optional plugins
+`vault:has-balance` accepts a nonnegative numeric `amount`. It is false when the amount is invalid, Vault is absent, or no economy service is available. These built-in handlers only read balances. They don't withdraw or deposit money.
 
-- **PlaceholderAPI:** resolve installed placeholder expansions in menu text and supported values.
-- **FancyNpcs:** provide personal NPC mirrors.
-- **SkinsRestorer:** resolve player skins for avatar and NPC features.
-- **CraftEngine:** use supported custom item and image tags.
+## Use LuckPerms groups and metadata
 
-These integrations are optional and version-sensitive. Check the server log and the compatibility information for the plugin versions installed on your server.
+`{luckperms:primary-group}`, `{luckperms:prefix}`, and `{luckperms:suffix}` read data for the online player. `luckperms:in-group` checks inherited group membership using the player's current context. `luckperms:meta-equals` compares a string metadata key with a given value in the current context.
 
-Read the complete [English built-in integrations guide](https://github.com/kekaop/UIcore/blob/orven/normal-source-build/docs/BUILTIN_INTEGRATIONS.md) for exact placeholders, condition names, parameters, and cache behavior.
+```yaml
+rank_menu:
+  camera-position:
+    type: player
+    distance: 1.5
+  layout:
+    rank:
+      name: '<yellow>Group: {luckperms:primary-group}'
+      x: 0
+      y: 0
+      z: 3.5
+      visible-if:
+        custom:
+          type: luckperms:in-group
+          group: vip
+```
+
+For `luckperms:meta-equals`, set `key` and `value` in the same `custom` section, for example `key: menu_theme` and `value: dark`.
+
+To check an ordinary permission, use the element's existing `permission` property or a standard UIcore condition. No extra LuckPerms condition is needed.
+
+Data is cached for 20 ticks per player and element. `UIcoreApi.refresh(player)` clears the cache and updates the open menu. Values are inserted as plain text; MiniMessage markup in a prefix or suffix isn't interpreted. If LuckPerms hasn't loaded the player yet, data is empty and conditions are false.

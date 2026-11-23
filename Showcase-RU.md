@@ -20,4 +20,4 @@
 - [Демонстрационные меню из комплекта](https://github.com/user-attachments/assets/60c09f38-9699-4fa7-9ec8-5ccf51af7e2b)
 - [Пример меню сервера](https://github.com/user-attachments/assets/50bd8035-eb6a-4ecd-9941-b3f17b2cd196)
 
-Пример из пяти экранов можно установить по инструкции [UIcore Lab](https://github.com/kekaop/UIcore/blob/orven/normal-source-build/showcase/README_RU.md).
+Установи [UIcore Lab](https://github.com/kekaop/UIcore/wiki/Lab-RU), чтобы попробовать пример из пяти экранов с галереей, ползунками, зумом и туром с выбором маршрута.

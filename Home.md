@@ -8,13 +8,14 @@ UIcore is a world-space interface framework for Minecraft servers. It places men
 
 - [Install UIcore](Installation) and its required dependency.
 - [Create a menu](Menu-Guide) using YAML.
-- [Build camera cutscenes](https://github.com/kekaop/UIcore/blob/orven/normal-source-build/docs/CUTSCENES.md) or [add drag and drop and zoom](https://github.com/kekaop/UIcore/blob/orven/normal-source-build/docs/INTERACTIONS_1_1.md).
+- [Build camera cutscenes](https://github.com/kekaop/UIcore/wiki/Cutscenes) or [add drag and drop and zoom](https://github.com/kekaop/UIcore/wiki/Interactions).
+- [Set up slots and templates](https://github.com/kekaop/UIcore/wiki/Slots-and-Templates) or [animate coordinates with expressions](https://github.com/kekaop/UIcore/wiki/Dynamic-Coordinates).
 - [Extend UIcore with Java](Java-API).
 - [Configure built-in and optional integrations](Integrations).
 - [Check tested server builds and known client issues](Compatibility).
 - [Try the bundled menus and watch the demos](Showcase).
 
-The repository's English documentation files are linked throughout these pages for complete configuration details and API reference.
+Follow the sidebar for installation, YAML examples, and the Java API. Start with `/uicore run demo_main` after installing UIcore.
 
 ## Features
 
